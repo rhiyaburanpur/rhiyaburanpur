@@ -1,6 +1,6 @@
 # [Rhiya Buranpur](https://rhiya.vercel.app/) 
 
-**Student Developer** — Zeal College of Engineering & Research, Pune
+**Student Developer** — Katholische Universität Eichstätt-Ingolstadt, Ingolstadt
 
 I build things that need to be fast, reliable, and scalable. Currently going deep on **Kubernetes** and **cloud-native infrastructure**, while keeping a strong foundation in Go and Python for backend systems.
 
